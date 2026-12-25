@@ -1,0 +1,7 @@
+Rendez les numéros, adresses, dates et QR codes de vos affiches cliquables directement sur votre site.
+Sélectionnez une affiche, vérifiez les liens puis copiez le code proposé dans votre page.
+Code court [algoria_affiches id="123"]. Les zones de chaque nouvelle image doivent être relues et validées. Sur une image peu contrastée, ajoutez les zones manquantes à la main. Un clic sur une adresse ou une date ouvre le service de cartes ou d’agenda indiqué dans la destination, que vous pouvez modifier. Aucun transfert du fichier à un service de reconnaissance.
+
+Tesseract.js et son moteur WebAssembly, les données françaises et jsQR 1.4.0 sont embarqués sous licence Apache 2.0. Sources et instructions de compilation disponibles sur https://github.com/naptha/tesseract.js, https://github.com/naptha/tesseract.js-core, https://github.com/tesseract-ocr/tessdata_fast et https://github.com/cozmo/jsQR/tree/v1.4.0 . Les modules distribués sont les versions livrées par les projets (npm, dist et fichiers de langue).
+
+Dans Algoria Affiches, les chemins par défaut de Tesseract.js 7.0.0 ont été adaptés pour charger uniquement les fichiers du dossier ocr/ de l’extension. Les modifications sont décrites dans readme.txt.
